@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+
+body {
+    background-color: #000000;
+    margin: 20px auto;
+    height: 100vh;
+}
+
+.container {
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+
+
+.container .color {
+    margin: 13px;
+    padding: 7px;
+    border-radius: 5px;
+    background-color: #fff;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    animation: fadeIn 0.4s ease;
+
+}
+
+
+@keyframes fadeIn {
+    from {
+        transform: translateY(10px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+.container .color:active {
+    transform: scale(0.95);
+}
+
+.color .react-box {
+    width: 185px;
+    height: 180px;
+    background-color: rgb(210, 12, 228);
+    border-radius: 5px;
+}
+
+.color:hover .react-box {
+    filter: brightness(106%);
+}
+
+.color .hex-value {
+    cursor: pointer;
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 550;
+    margin: 12px 0 8px;
+}
+
+.refresh-btn {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    outline: 0;
+    border: 2px solid #fff;
+    cursor: pointer;
+    padding: 15px 20px;
+    background-color: rgb(210, 12, 228);
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 550;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.refresh-btn:hover {
+    background-color: rebeccapurple;
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .container {
+        display: grid;
+        grid-template-columns: repeat(2, 170px);
+        /* flexible columns */
+        gap: 12px;
+        padding: 10px;
+        justify-items: center;
+    }
+
+    .color .react-box {
+        width: 150px;
+        height: 150px;
+    }
+
+    .color .hex-value {
+        font-size: 1rem;
+    }
+
+    .refresh-btn {
+        right: -50px;
+        top: 50%;
+        font-size: 0.9rem;
+        padding: 10px 14px;
+        transition: all 0.3 ease;
+    }
+
+    .refresh-btn:hover {
+        right: 0px;
+    }
+}
